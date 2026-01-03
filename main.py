@@ -17,9 +17,9 @@ from multiprocessing import Process
 import threading
 from bs4 import BeautifulSoup
 stopuser = {}
-token ='8431063038:AAEOhcdU1qhQFDBBARylbOdPpYRkmNc9ztk'
+token ='6596381886:AAFzR8kO1Ut9m85vGdk08cRUvVjwIvM_7S0'
 bot=telebot.TeleBot(token,parse_mode="HTML")
-admin=7723389995
+admin=5803180946
 command_usage = {}
 def reset_command_usage():
 	for user_id in command_usage:
@@ -60,7 +60,7 @@ ____________
 
 
 
-CHANNEL_ID = "@moksha_vip"
+CHANNEL_ID = "@FICNETWORK"
 
 
 def check_sub(user_id):
@@ -236,7 +236,7 @@ BIN → <code>{cc[:6]} - {card_type} - {brand}</code>
 Bank     → {bank}
 Country  → <code>{country} {country_flag}</code>
 Time     → {"{:.1f}".format(execution_time)} sec
-Bot By   → <a href='tg://user?id=7723389995'>𝙈𝙊𝙆𝙎𝙃𝘼</a>
+Bot By   → <a href='tg://user?id=5803180946'>SOFI MOHSIN</a>
 """
 
                     if "success" in last or 'succeeded' in last or 'avs' in last or 'added' in last or 'Duplicate' in last or 'Approved' in last or 'succeed' in last or 'payment method successfully added.' in last:
